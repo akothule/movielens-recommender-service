@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Environments & Secrets
+.env
+.env.*
+
+# Data, Models & Experiment Tracking
+data/
+artifacts/
+models/
+mlruns/
+wandb/
+*.parquet
+*.csv
+*.pt
+*.pth
+*.onnx
+
+# Notebooks
+.ipynb_checkpoints/
